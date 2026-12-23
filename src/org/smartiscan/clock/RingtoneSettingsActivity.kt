@@ -17,6 +17,7 @@ import android.view.View
 import android.widget.LinearLayout
 import android.widget.ScrollView
 import android.widget.TextView
+import android.window.OnBackInvokedDispatcher
 import org.smartiscan.clock.ui.ClockHeaderBar
 import org.smartiscan.ui.Design
 import org.smartiscan.ui.PageBackground
@@ -99,7 +100,10 @@ class RingtoneSettingsActivity : Activity() {
         val ringtones = ArrayList<ToneItem>()
         ringtones.add(ToneItem(getString(R.string.ringtone_silent), null, "", isDefault = false))
         ringtones.add(ToneItem(getString(R.string.ringtone_default), null, null, isDefault = true))
-        val rm = RingtoneManager(this).apply { setType(RingtoneManager.TYPE_ALARM) }
+        // Context constructor, not the Activity one: the Activity variant queries through
+        // managedQuery(), and closing that cursor here makes performRestart() crash with a
+        // StaleDataException when this activity restarts after the document picker.
+        val rm = RingtoneManager(applicationContext).apply { setType(RingtoneManager.TYPE_ALARM) }
         try {
             rm.cursor?.use { c ->
                 while (c.moveToNext()) {
@@ -114,11 +118,7 @@ class RingtoneSettingsActivity : Activity() {
         if (!selectedIsDefault && !selectedUri.isNullOrEmpty() && !selectedUri!!.startsWith("playlist:") &&
             ringtones.none { it.uriValue == selectedUri }
         ) {
-            val customTitle = try {
-                RingtoneManager.getRingtone(this, Uri.parse(selectedUri))?.getTitle(this)
-            } catch (_: Exception) {
-                null
-            } ?: getString(R.string.ringtone_custom)
+            val customTitle = RingtoneTitle.resolve(this, selectedUri!!, getString(R.string.ringtone_custom))
             ringtones.add(2, ToneItem(customTitle, null, selectedUri, isDefault = false))
         }
 
@@ -136,16 +136,17 @@ class RingtoneSettingsActivity : Activity() {
         root.addView(scroll)
         setContentView(root)
         refreshCheckedStates()
+
+        // targetSdk 36 routes both gesture and key back through OnBackInvokedDispatcher;
+        // the deprecated onBackPressed override is never invoked, which would lose the result.
+        onBackInvokedDispatcher.registerOnBackInvokedCallback(OnBackInvokedDispatcher.PRIORITY_DEFAULT) {
+            finishWithResult()
+        }
     }
 
     override fun onPause() {
         stopPreview()
         super.onPause()
-    }
-
-    @Deprecated("Deprecated in Java")
-    override fun onBackPressed() {
-        finishWithResult()
     }
 
     @Deprecated("Deprecated in Java")

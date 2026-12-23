@@ -303,12 +303,7 @@ class AddAlarmActivity : Activity() {
             }
             return getString(R.string.ringtone_playlist_section)
         }
-        return try {
-            val r = RingtoneManager.getRingtone(this, Uri.parse(uriStr))
-            r?.getTitle(this)?.takeIf { it.isNotBlank() } ?: getString(R.string.ringtone_custom)
-        } catch (_: Exception) {
-            getString(R.string.ringtone_custom)
-        }
+        return RingtoneTitle.resolve(this, uriStr, getString(R.string.ringtone_custom))
     }
 
     /** A11 Repeat dialog: Mon..Sun multi-select + "Follow statutory holidays & workdays" toggle. */
