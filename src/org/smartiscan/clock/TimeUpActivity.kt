@@ -16,6 +16,7 @@ import android.view.WindowManager
 import android.widget.FrameLayout
 import android.widget.LinearLayout
 import android.widget.TextView
+import android.window.OnBackInvokedDispatcher
 import org.smartiscan.clock.alarm.AlarmKlaxonService
 import org.smartiscan.clock.alarm.AlarmScheduler
 import org.smartiscan.clock.ui.ClockArt
@@ -127,6 +128,11 @@ class TimeUpActivity : Activity() {
         card.addView(bottomBox)
         root.addView(card)
         setContentView(root)
+
+        // A11 TimeUp.onBackPressed is an empty override: back is ignored on the timer-up
+        // alert so the ringing cannot be orphaned without UI; only 确定 stops it.
+        onBackInvokedDispatcher.registerOnBackInvokedCallback(OnBackInvokedDispatcher.PRIORITY_DEFAULT) {
+        }
     }
 
     override fun onDestroy() {

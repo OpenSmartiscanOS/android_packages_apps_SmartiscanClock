@@ -32,6 +32,7 @@ import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.RelativeLayout
 import android.widget.TextView
+import android.window.OnBackInvokedDispatcher
 import org.smartiscan.clock.alarm.AlarmScheduler
 import org.smartiscan.clock.data.Alarm
 import org.smartiscan.clock.data.ClockStore
@@ -299,6 +300,12 @@ class AlarmAlertActivity : Activity(), SensorEventListener {
 
         root.addView(cardView)
         setContentView(root)
+
+        // A11 AlarmAlert.onBackPressed: back on the firing alarm dismisses it (stops the
+        // klaxon) instead of leaving sound playing without UI.
+        onBackInvokedDispatcher.registerOnBackInvokedCallback(OnBackInvokedDispatcher.PRIORITY_DEFAULT) {
+            doDismiss()
+        }
 
         registerReceiver(
             dismissReceiver,
