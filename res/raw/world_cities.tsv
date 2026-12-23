@@ -1,0 +1,624 @@
+201000489	Asia/Istanbul	Istanbul	Turkey	伊斯坦布尔	土耳其	yi si tan bu er	ystbe
+201000855	Africa/Abidjan	Abidjan	Cote d'Ivoire	阿比让	科特迪瓦	a bi rang	abr
+201000730	Africa/Dakar	Dakar	Senegal	达喀尔	塞内加尔	da ka er	dke
+201000858	Asia/Amman	Amman	Jordan	安曼	约旦	an man	am
+201000914	Asia/Anadyr	Anadyr	Russia	阿纳德尔	俄罗斯	a na de er	ande
+201000915	Asia/Aqtau	Aqtau	Kazakhstan	阿克套	哈萨克斯坦	a ke tao	akt
+201000445	Asia/Baghdad	Baghdad	Iraq	巴格达	伊拉克	ba ge da	bgd
+201000916	Asia/Bahrain	Bahrain	Bahrain	巴林	巴林	ba lin	bl
+201000917	Asia/Baku	Baku	Azerbaijan	巴库	阿塞拜疆	ba ku	bk
+201000544	Asia/Bangkok	Bangkok	Thailand	曼谷	泰国	man gu	mg
+201000898	Asia/Beirut	Beirut	Lebanon	贝鲁特	黎巴嫩	bei lu te	blt
+201000468	Asia/Damascus	Damascus	Syria	大马士革	叙利亚	da ma shi ge	dmsg
+201000722	Africa/Dar_es_Salaam	Dar es Salaam	Tanzania	达累斯萨拉姆	坦桑尼亚	da lei si sa la mu	dlsslm
+201000748	Asia/Dhaka	Dhaka	Bangladesh	达卡	孟加拉国	da ka	dk
+201000918	Asia/Dubai	Dubai	United Arab Emirates	迪拜	阿拉伯联合酋长国	di bai	db
+201000919	Asia/Gaza	Gaza	Palestine Territories	加沙	巴勒斯坦	jia sha	js
+201000920	Asia/Hebron	Hebron	Palestine Territories	希伯伦	巴勒斯坦	xi bo lun	xbl
+201000642	Asia/Ho_Chi_Minh	Ho Chi Minh City	Vietnam	胡志明市	越南	hu zhi ming shi	hzms
+101320101	Asia/Hong_Kong	Hong Kong	China	香港	中国	xiang gang	xg
+201000462	Asia/Jakarta	Jakarta	Indonesia	雅加达	印度尼西亚	ya jia da	yjd
+201000904	Asia/Jerusalem	Jerusalem		耶路撒冷		ye lu sa leng	ylsl
+201000652	Asia/Kabul	Kabul	Afghanistan	喀布尔	阿富汗	ka bu er	kbe
+201000921	Africa/Djibouti	Djibouti	Djibouti	吉布提	吉布提	ji bu ti	jbt
+201000922	Asia/Karachi	Karachi	Pakistan	卡拉奇	巴基斯坦	ka la qi	klq
+201000764	Asia/Kathmandu	Kathmandu	Nepal	加德满都	尼泊尔	jia de man du	jdmd
+201000193	Asia/Kuala_Lumpur	Kuala Lumpur	Malaysia	吉隆坡	马来西亚	ji long po	jlp
+201000923	Asia/Kuwait	Kuwait	Kuwait	科威特	科威特	ke wei te	kwt
+101330101	Asia/Macau	Macau	China	澳门	中国	ao men	am
+201000627	Asia/Manila	Manila	Philippines	马尼拉	菲律宾	ma ni la	mnl
+201000924	Asia/Muscat	Muscat	Oman	马斯喀特	阿曼	ma si ka te	mskt
+201000524	Asia/Phnom_Penh	Phnom Penh	Cambodia	金边	柬埔寨	jin bian	jb
+201000512	Asia/Pyongyang	Pyongyang	North Korea	平壤	朝鲜	ping rang	pr
+201000732	Africa/Freetown	Freetown	Sierra Leone	弗里敦	塞拉利昂	fu li dun	fld
+201000533	Asia/Riyadh	Riyadh	Saudi Arabia	利雅得	沙特阿拉伯	li ya de	lyd
+201000221	Asia/Seoul	Seoul	South Korea	首尔	韩国	shou er	se
+101020100	Asia/Shanghai	Shanghai	China	上海	中国	shang hai	sh
+201000157	Asia/Singapore	Singapore	Singapore	新加坡	新加坡	xin jia po	xjp
+201000020	Asia/Taipei	Taipei	China	台北	中国	tai bei	tb
+201000451	Asia/Tehran	Tehran	Iran	德黑兰	伊朗	de hei lan	dhl
+201000925	Asia/Tel_Aviv	Tel Aviv	Israel	特拉维夫	以色列	te la wei fu	tlwf
+201000197	Asia/Tokyo	Tokyo	Japan	东京	日本	dong jing	dj
+201000701	Africa/Gaborone	Gaborone	Botswana	哈博罗内	博茨瓦纳	ha bo luo nei	hbln
+201000926	Asia/Ulaanbaatar	Ulaanbaatar	Mongolia	乌兰巴托	蒙古国	wu lan ba tuo	wlbt
+201000927	Atlantic/Bermuda	Bermuda	Bermuda	百慕大	百慕大	bai mu da	bmd
+201000928	Atlantic/Canary	Canary Islands	Spain	加那利群岛	西班牙	jia na li qun dao	jnlqd
+201000929	Atlantic/Cape_Verde	Cape Verde	Cape Verde	佛得角	佛得角	fo de jiao	fdj
+201000930	Atlantic/Reykjavik	Reykjavik	Iceland	雷克雅未克	冰岛	lei ke ya wei ke	lkywk
+201000931	Atlantic/Stanley	Stanley	Falkland Islands	斯坦利	福克兰群岛	si tan li	stl
+201000101	Australia/Adelaide	Adelaide	Australia	阿德莱德	澳大利亚	a de lai de	adld
+201000094	Australia/Brisbane	Brisbane	Australia	布里斯班	澳大利亚	bu li si ban	blsb
+201000099	Australia/Canberra	Canberra	Australia	堪培拉	澳大利亚	kan pei la	kpl
+201000108	Australia/Darwin	Darwin	Australia	达尔文	澳大利亚	da er wen	dew
+201000932	Africa/Harare	Harare	Zimbabwe	哈拉雷	津巴布韦	ha la lei	hll
+201000090	Australia/Melbourne	Melbourne	Australia	墨尔本	澳大利亚	mo er ben	meb
+201000933	Australia/NSW	New South Wales	Australia	新南威尔士	澳大利亚	xin nan wei er shi	xnwes
+201000096	Australia/Perth	Perth	Australia	珀斯	澳大利亚	po si	ps
+201000934	Australia/Queensland	Queensland	Australia	昆士兰	澳大利亚	kun shi lan	ksl
+201000104	Australia/Sydney	Sydney	Australia	悉尼	澳大利亚	xi ni	xn
+201000935	Canada/Newfoundland	Newfoundland	United States	纽芬兰	加拿大	niu fen lan	nfl
+201000936	Canada/Saskatchewan	Saskatoon	Canada	萨斯卡通	加拿大	sa si ka tong	sskt
+201000937	Chile/EasterIsland	Easter Island	Republic of Chile	复活节岛	智利共和国	fu huo jie dao	fhjd
+201000403	Europe/Amsterdam	Amsterdam	Netherlands	阿姆斯特丹	荷兰	a mu si te dan	amstd
+201000458	Africa/Johannesburg	Johannesburg	South Africa	约翰内斯堡	南非	yue han nei si bao	yhnsb
+201000754	Europe/Andorra	Andorra la Vella	Andorra	安道尔城	安道尔	an dao er cheng	adec
+201000392	Europe/Athens	Athens	Greece	雅典	希腊	ya dian	yd
+201000110	Europe/Belfast	Belfast	United Kingdom	贝尔法斯特	英国	bei er fa si te	befst
+201000902	Europe/Belgrade	Belgrade	Serbia	贝尔格莱德	塞尔维亚	bei er ge lai de	begld
+201000260	Europe/Berlin	Berlin	Germany	柏林	德国	bo lin	bl
+201000938	Europe/Bratislava	Bratislava	Slovakia	布拉迪斯拉发	斯洛伐克	bu la di si la fa	bldslf
+201000522	Europe/Brussels	Brussels	Belgium	布鲁塞尔	比利时	bu lu sai er	blse
+201000607	Europe/Bucharest	Bucharest	Romania	布加勒斯特	罗马尼亚	bu jia le si te	bjlst
+201000454	Europe/Budapest	Budapest	Hungary	布达佩斯	匈牙利	bu da pei si	bdps
+201000939	Europe/Chisinau	Chisinau	Moldova	基希讷乌	摩尔多瓦	ji xi ne wu	jxnw
+201000668	Africa/Kampala	Kampala	Uganda	坎帕拉	乌干达	kan pa la	kpl
+201000344	Europe/Copenhagen	Copenhagen	Denmark	哥本哈根	丹麦	ge ben ha gen	gbhg
+201000940	Europe/Dublin	Dublin	Ireland	都柏林	爱尔兰共和国	du bo lin	dbl
+201000941	Europe/Gibraltar	Gibraltar	Gibraltar	直布罗陀	直布罗陀	zhi bu luo tuo	zblt
+201000616	Europe/Helsinki	Helsinki	Finland	赫尔辛基	芬兰	he er xin ji	hexj
+201000429	Europe/Kiev	Kiev	Ukraine	基辅	乌克兰	ji fu	jf
+201000412	Europe/Lisbon	Lisbon	Portugal	里斯本	葡萄牙	li si ben	lsb
+201000135	Europe/London	London	United Kingdom	伦敦	英国	lun dun	ld
+201000705	Europe/Luxembourg	Luxembourg	Luxembourg	卢森堡	卢森堡	lu sen bao	lsb
+201000942	Africa/Khartoum	Khartoum	Sudan	喀土木	苏丹共和国	ka tu mu	ktm
+201000321	Europe/Madrid	Madrid	Spain	马德里	西班牙	ma de li	mdl
+201000943	Europe/Malta	Malta	Malta	马耳他	马耳他	ma er ta	met
+201000944	Europe/Minsk	Minsk	Belarus	明斯克	白俄罗斯共和国	ming si ke	msk
+201000945	Europe/Monaco	Monaco	Monaco	摩纳哥	摩纳哥	mo na ge	mng
+201000244	Europe/Moscow	Moscow	Russia	莫斯科	俄罗斯	mo si ke	msk
+201000399	Europe/Oslo	Oslo	Norway	奥斯陆	挪威	ao si lu	asl
+201000328	Europe/Paris	Paris	France	巴黎	法国	ba li	bl
+201000946	Europe/Prague	Prague	Czech Republic	布拉格	捷克共和国	bu la ge	blg
+201000788	Europe/Riga	Riga	Latvia	里加	拉脱维亚	li jia	lj
+201000304	Europe/Rome	Rome	Italy	罗马	意大利	luo ma	lm
+201000907	Africa/Kigali	Kigali	Rwanda	基加利	卢旺达	ji jia li	jjl
+201000718	Europe/San_Marino	San Marino	San Marino	圣马力诺	圣马力诺	sheng ma li nuo	smln
+201000947	Europe/Sarajevo	Sarajevo	Bosnia and Herzegovina	萨拉热窝	波斯尼亚和黑塞哥维那	sa la re wo	slrw
+201000433	Europe/Simferopol	Simferopol	Ukraine	辛菲罗波尔	乌克兰	xin fei luo bo er	xflbe
+201000948	Europe/Skopje	Skopje	Macedonia (FYROM)	斯科普里	马其顿共和国	si ke pu li	skpl
+201000678	Europe/Sofia	Sofia	Bulgaria	索非亚	保加利亚	suo fei ya	sfy
+201000569	Europe/Stockholm	Stockholm	Sweden	斯德哥尔摩	瑞典	si de ge er mo	sdgem
+201000837	Europe/Tallinn	Tallinn	Estonia	塔林	爱沙尼亚	ta lin	tl
+201000949	Europe/Vatican	Vatican	Vatican	梵蒂冈	梵蒂冈	fan di gang	fdg
+201000497	Europe/Vienna	Vienna	Austria	维也纳	奥地利	wei ye na	wyn
+201000599	Europe/Vilnius	Vilnius	Lithuania	维尔纽斯	立陶宛	wei er niu si	wens
+201000694	Africa/Accra	Accra	Ghana	阿克拉	加纳	a ke la	akl
+201000950	Africa/Kinshasa	Kinshasa	Democratic Republic of the Congo	金沙萨	刚果民主共和国	jin sha sa	jss
+201000535	Europe/Warsaw	Warsaw	Poland	华沙	波兰	hua sha	hs
+201000684	Europe/Zagreb	Zagreb	Croatia	萨格勒布	克罗地亚	sa ge le bu	sglb
+201000582	Europe/Zurich	Zurich	Switzerland	苏黎世	瑞士	su li shi	sls
+201000661	Indian/Antananarivo	Antananarivo	Madagascar	塔那那利佛	马达加斯加	ta na na li fo	tnnlf
+201000951	Indian/Maldives	Maldives	Maldives	马尔代夫	马尔代夫	ma er dai fu	medf
+201000213	Pacific/Auckland	Auckland	New Zealand	奥克兰	新西兰	ao ke lan	akl
+201000952	Pacific/Fiji	Fiji	Fiji	斐济	斐济	fei ji	fj
+201000953	Pacific/Guam	Guam	Guam	关岛	关岛	guan dao	gd
+201000051	Pacific/Honolulu	Honolulu	United States	檀香山	美国	tan xiang shan	txs
+201000954	Africa/Lagos	Lagos	Nigeria	拉各斯	尼日利亚	la ge si	lgs
+201000955	Pacific/Kiritimati	Kiritimati	Kiribati	圣诞岛	基里巴斯	sheng dan dao	sdd
+201000814	Pacific/Noumea	Noumea	New Caledonia	努美阿	新喀里多尼亚	nu mei a	nma
+201000956	Pacific/Samoa	Samoa	Samoa	萨摩亚	萨摩亚	sa mo ya	smy
+201000957	Pacific/Tahiti	Tahiti	French Polynesia	塔希提岛	法属波利尼西亚	ta xi ti dao	txtd
+201000958	America/Antigua	St. John's	Antigua and Barbuda	圣约翰斯	安提瓜和巴布达	sheng yue han si	syhs
+201000959	America/Chicago	Austin	United States	奥斯汀	美国	ao si ting	ast
+201000056	America/New_York	Boston	United States	波士顿	美国	bo shi dun	bsd
+201000151	America/Denver	Calgary	Canada	卡尔加里	加拿大	ka er jia li	kejl
+201000960	America/New_York	Columbus	United States	哥伦布	美国	ge lun bu	glb
+201000961	America/Chicago	Dallas	United States	达拉斯	美国	da la si	dls
+201000962	Africa/Maseru	Maseru	Lesotho	马塞卢	莱索托	ma sai lu	msl
+201000912	America/New_York	Knoxville	United States	诺克斯维尔	美国	nuo ke si wei er	nkswe
+201000963	America/Chicago	Memphis	United States	孟菲斯	美国	meng fei si	mfs
+201000046	America/New_York	Miami	United States	迈阿密	美国	mai a mi	mam
+201000964	America/Chicago	Minneapolis	United States	明尼阿波里斯	美国	ming ni a bo li si	mnabls
+201000127	America/New_York	Ottawa	Canada	渥太华	加拿大	wo tai hua	wth
+201000075	America/New_York	Philadelphia	United States	费城	美国	fei cheng	fc
+201000084	America/Los_Angeles	Portland	United States	波特兰	美国	bo te lan	btl
+201000965	America/Los_Angeles	San Diego	United States	圣迭戈	美国	sheng die ge	sdg
+201000042	America/Los_Angeles	San Francisco	United States	旧金山	美国	jiu jin shan	jjs
+201000078	America/Denver	Salt Lake City	United States	盐湖城	美国	yan hu cheng	yhc
+201000600	Africa/Mogadishu	Mogadishu	Somalia	摩加迪沙	索马里	mo jia di sha	mjds
+201000477	America/Costa_Rica	San Jose	Costa Rica	圣何塞	哥斯达黎加	sheng he sai	shs
+201000966	America/Guatemala	San Salvador	El Salvador	圣萨尔瓦多	萨尔瓦多	sheng sa er wa duo	ssewd
+201000080	America/Los_Angeles	Seattle	United States	西雅图	美国	xi ya tu	xyt
+201000967	America/Chicago	St. Louis	United States	圣路易斯	美国	sheng lu yi si	slys
+201000044	America/New_York	Washington D.C.	United States	华盛顿	美国	hua sheng dun	hsd
+201000968	America/Chicago	Houston	United States	休斯顿	美国	xiu si dun	xsd
+201000969	America/Chicago	San Antonio	United States	圣安东尼奥	美国	sheng an dong ni ao	sadna
+201000970	America/New_York	Jacksonville	United States	杰克逊维尔	美国	jie ke xun wei er	jkxwe
+201000971	America/New_York	Baltimore	United States	巴尔的摩	美国	ba er de mo	bedm
+201000972	America/Chicago	Nashville	United States	纳什维尔	美国	na shi wei er	nswe
+201000973	Africa/Nairobi	Nairobi	Kenya	奈洛比	肯尼亚	nai luo bi	nlb
+201000974	America/Chicago	Milwaukee	United States	密尔沃基	美国	mi er wo ji	mewj
+201000975	America/Chicago	Oklahoma City	United States	俄克拉何马城	美国	e ke la he ma cheng	eklhmc
+201000069	America/Los_Angeles	Las Vegas	United States	拉斯维加斯	美国	la si wei jia si	lswjs
+201000976	America/Denver	Albuquerque	United States	阿尔伯克基	美国	a er bo ke ji	aebkj
+201000977	MST	Tucson	United States	图森	美国	tu sen	ts
+201000978	America/Los_Angeles	Sacramento	United States	萨克拉门托	美国	sa ke la men tuo	sklmt
+201000049	America/New_York	Atlanta	United States	亚特兰大	美国	ya te lan da	ytld
+201000979	America/New_York	Cleveland	United States	克利夫兰	美国	ke li fu lan	klfl
+201000980	America/Chicago	New Orleans	United States	新奥尔良	美国	xin ao er liang	xael
+201000981	America/New_York	Tampa	United States	坦帕	美国	tan pa	tp
+201000982	Africa/Sao_Tome	São Tomé	São Tomé and Príncipe	圣多美	圣多美和普林西比	sheng duo mei	sdm
+201000112	America/New_York	Pittsburgh	United States	匹兹堡	美国	pi zi bao	pzb
+201000983	America/New_York	Cincinnati	United States	辛辛那提	美国	xin xin na ti	xxnt
+201000984	America/Los_Angeles	Mountain View	United States	山景城	美国	shan jing cheng	sjc
+201000985	America/Los_Angeles	Reno	United States	里诺	美国	li nuo	ln
+201000986	PDT	Black Rock City	United States	黑岩城	美国	hei yan cheng	hyc
+201000703	Asia/Riyadh	Doha	Qatar	多哈	卡塔尔	duo ha	dh
+101010100	Asia/Shanghai	Beijing	China	北京	中国	bei jing	bj
+201000363	Asia/Kolkata	Mumbai	India	孟买	印度	meng mai	mm
+201000181	Asia/Tokyo	Osaka	Japan	大阪	日本	da ban	db
+201000987	Africa/Timbuktu	Timbuktu	Mali	廷巴克图	马里	ting ba ke tu	tbkt
+201000505	Asia/Karachi	Lahore	Pakistan	拉合尔	巴基斯坦	la he er	lhe
+201000988	Asia/Riyadh	Sanaa	Yemen	萨那	也门	sa na	sn
+201000326	Europe/Madrid	Barcelona	Spain	巴塞罗那	西班牙	ba sai luo na	bsln
+201000280	Europe/Berlin	Munich	Germany	慕尼黑	德国	mu ni hei	mnh
+201000288	Europe/Rome	Milan	Italy	米兰	意大利	mi lan	ml
+201000272	Europe/Berlin	Frankfurt	Germany	法兰克福	德国	fa lan ke fu	flkf
+201000643	Asia/Bangkok	Hanoi	Vietnam	河内	越南	he nei	hn
+201000482	Europe/Istanbul	Ankara	Turkey	安卡拉	土耳其	an ka la	akl
+201000355	Asia/Kolkata	Bangalore	India	班加罗尔	印度	ban jia luo er	bjle
+201000235	America/Sao_Paulo	Brasília	Brazil	巴西利亚	巴西	ba xi li ya	bxly
+201000449	Africa/Tripoli	Tripoli	Libya	的黎波里	利比亚	de li bo li	dlbl
+201000456	Africa/Johannesburg	Cape Town	South Africa	开普敦	南非	kai pu dun	kpd
+201000502	Asia/Karachi	Islamabad	Pakistan	伊斯兰堡	巴基斯坦	yi si lan bao	yslb
+201000989	America/Sao_Paulo	Rio de Janeiro	Brazil	里约热内卢	巴西	li yue re nei lu	lyrnl
+201000990	America/Detroit	Ann Arbor	United States	安阿伯	美国	an a bo	aab
+201000991	America/Denver	Boulder	United States	博尔德	美国	bo er de	bed
+201000992	America/New_York	Cambridge	United States	剑桥	美国	jian qiao	jq
+201000993	America/Los_Angeles	Kirkland	United States	柯克兰	美国	ke ke lan	kkl
+201000994	America/Chicago	Madison	United States	麦迪逊	美国	mai di xun	mdx
+101280101	Asia/Shanghai	Guangzhou	China	广州	中国	guang zhou	gz
+201000361	Asia/Kolkata	Hyderabad	India	海得拉巴	印度	hai de la ba	hdlb
+201000597	Africa/Tunis	Tunis	Tunisia	突尼斯	突尼斯	tu ni si	tns
+201000995	America/New_York	Reston	United States	雷斯顿	美国	lei si dun	lsd
+201000036	America/Anchorage	Anchorage	United States	安克雷奇	美国	an ke lei qi	aklq
+201000727	Africa/Addis_Ababa	Addis Ababa	Ethiopia	亚的斯亚贝巴	埃塞俄比亚	ya de si ya bei ba	ydsybb
+201000771	America/Asuncion	Asunción	Paraguay	亚松森	巴拉圭	ya song sen	yss
+201000996	America/Barbados	Barbados	Barbados	巴巴多斯	巴巴多斯	ba ba duo si	bbds
+201000997	America/Belize	Belize	Belize	伯利兹	伯利兹	bo li zi	blz
+201000471	America/Bogota	Bogotá	Colombia	波哥大	哥伦比亚	bo ge da	bgd
+201000405	America/Buenos_Aires	Buenos Aires	Argentina	布宜诺斯艾利斯	阿根廷	bu yi nuo si ai li si	bynsals
+201000486	America/Cancun	Cancun	Mexico	坎昆	墨西哥	kan kun	kk
+201000741	America/Caracas	Caracas	Venezuela	加拉加斯	委内瑞拉	jia la jia si	jljs
+201000998	America/Cayman	Cayman	United States	开曼群岛	美国	kai man qun dao	kmqd
+201000883	Africa/Algiers	Algiers	Algeria	阿尔及尔	阿尔及利亚	a er ji er	aeje
+201000053	America/Chicago	Chicago	United States	芝加哥	美国	zhi jia ge	zjg
+201000999	America/Costa_Rica	Costa Rica	Costa Rica	哥斯达黎加	哥斯达黎加	ge si da li jia	gsdlj
+201001000	America/Curacao	Curaçao	Curaçao	库拉索	库拉索	ku la suo	kls
+201001001	America/Dawson_Creek	Dawson Creek	Canada	道森克里克	加拿大	dao sen ke li ke	dsklk
+201000086	America/Denver	Denver	United States	丹佛	美国	dan fo	df
+201000060	America/Detroit	Detroit	United States	底特律	美国	di te lü	dtl
+201001002	America/Dominica	Dominica	Dominica	多米尼加	多米尼克国	duo mi ni jia	dmnj
+201000142	America/Edmonton	Edmonton	Canada	埃德蒙顿	加拿大	ai de meng dun	admd
+201001003	America/Fortaleza	Fortaleza	Brazil	福塔雷萨	巴西	fu ta lei sa	ftls
+201001004	Africa/Blantyre	Blantyre	Malawi	布兰太尔	马拉维	bu lan tai er	blte
+201001005	America/Grenada	Grenada	Grenada	格林纳达	格林纳达	ge lin na da	glnd
+201001006	America/Guatemala	Guatemala City	Guatemala	危地马拉	危地马拉	wei di ma la	wdml
+201001007	America/Guyana	Guyana	Guyana	圭亚那	圭亚那	gui ya na	gyn
+201000131	America/Halifax	Halifax	Canada	哈利法克斯	加拿大	ha li fa ke si	hlfks
+201000421	America/Havana	Havana	Cuba	哈瓦那	古巴	ha wa na	hwn
+201001008	America/Indiana/Indianapolis	Indianapolis	United States	印第安纳波利斯	美国	yin di an na bo li si	ydanbls
+201001009	America/Indiana/Knox	Knox	United States	诺克斯	美国	nuo ke si	nks
+201001010	America/Indiana/Marengo	Marengo	United States	马伦戈	美国	ma lun ge	mlg
+201001011	America/Indiana/Petersburg	Petersburg	United States	彼得斯堡	美国	bi de si bao	bdsb
+201001012	Africa/Brazzaville	Brazzaville	Congo	布拉柴维尔	刚果共和国	bu la chai wei er	blcwe
+201001013	America/Indiana/Tell_City	Tell City	United States	特尔城	美国	te er cheng	tec
+201001014	America/Indiana/Vevay	Vevay	United States	韦韦	美国	wei wei	ww
+201001015	America/Indiana/Vincennes	Vincennes	United States	温森斯	法国	wen sen si	wss
+201001016	America/Indiana/Winamac	Winamac	United States	威纳马克	美国	wei na ma ke	wnmk
+201000841	America/Jamaica	Kingston	Jamaica	金斯敦	牙买加	jin si dun	jsd
+201000844	America/La_Paz	Nuestra Señora de La Paz	Bolivia	拉巴斯	玻利维亚	la ba si	lbs
+201000593	America/Lima	Lima	Peru	利马	秘鲁	li ma	lm
+201000039	America/Los_Angeles	Los Angeles	United States	洛杉矶	美国	luo shan ji	lsj
+201001017	America/Louisville	Louisville	United States	路易斯维尔	美国	lu yi si wei er	lyswe
+201000756	America/Managua	Managua	Nicaragua	马那瓜	尼加拉瓜	ma na gua	mng
+201000381	Africa/Cairo	Cairo	Egypt	开罗	埃及	kai luo	kl
+201001018	America/Martinique	Martinique	Martinique	马提尼克	马提尼克	ma ti ni ke	mtnk
+201001019	America/Mendoza	Mendoza	Argentina	门多萨	阿根廷	men duo sa	mds
+201001020	America/Metlakatla	Metlakatla	United States	梅特拉卡特拉	美国	mei te la ka te la	mtlktl
+201000484	America/Mexico_City	Mexico City	Mexico	墨西哥城	墨西哥	mo xi ge cheng	mxgc
+201001021	America/Monterrey	Monterrey	Mexico	蒙特雷	墨西哥	meng te lei	mtl
+201000438	America/Montevideo	Montevideo	Uruguay	蒙得维的亚	乌拉圭	meng de wei de ya	mdwdy
+201000120	America/Montreal	Montreal	Canada	蒙特利尔	加拿大	meng te li er	mtle
+201001022	America/Nassau	Nassau	Bahamas	拿骚	巴哈马群岛	na sao	ns
+201000071	America/New_York	New York	United States	纽约	美国	niu yue	ny
+201000786	Africa/Casablanca	Casablanca	Morocco	卡萨布兰卡	摩洛哥	ka sa bu lan ka	ksblk
+201001023	America/North_Dakota/Center	Center	United States	森特	美国	sen te	st
+201001024	America/North_Dakota/New_Salem	New Salem	United States	新塞勒姆	美国	xin sai le mu	xslm
+201000773	America/Panama	Panama City	Panama	巴拿马城	巴拿马	ba na ma cheng	bnmc
+201001025	America/Phoenix	Phoenix	United States	菲尼克斯	美国	fei ni ke si	fnks
+201001026	America/Port_of_Spain	Port of Spain	Trinidad and Tobago	西班牙港	特立尼达和多巴哥	xi ban ya gang	xbyg
+201000834	America/Port-au-Prince	Port-au-Prince	Haiti	太子港	海地	tai zi gang	tzg
+201001027	America/Santo_Domingo	Santo Domingo	Dominican Republic	圣多明戈	多米尼加共和国	sheng duo ming ge	sdmg
+201000242	America/Sao_Paulo	São Paulo	Brazil	圣保罗	巴西	sheng bao luo	sbl
+201001028	America/St_Johns	St. Johns	Canada	圣约翰	加拿大	sheng yue han	syh
+201001029	Africa/Conakry	Conakry	Guinea	科纳克里	几内亚	ke na ke li	knkl
+201001030	America/St_Kitts	St. Kitts	The Federation of Saint Kitts and Nevis	圣基茨	圣基茨和尼维斯联邦	sheng ji ci	sjc
+201001031	America/St_Lucia	St. Lucia	St Lucia	圣卢西亚	圣卢西亚	sheng lu xi ya	slxy
+201001032	America/St_Thomas	St. Thomas	US Virgin Islands	圣托马斯	美属维尔京群岛	sheng tuo ma si	stms
+201001033	America/Tijuana	Tijuana	Mexico	蒂华纳	墨西哥	di hua na	dhn
+201000138	America/Toronto	Toronto	Canada	多伦多	加拿大	duo lun duo	dld
+201000144	America/Vancouver	Vancouver	Canada	温哥华	加拿大	wen ge hua	wgh
+201000149	America/Winnipeg	Winnipeg	Canada	温尼伯	加拿大	wen ni bo	wnb
+201001200	Antarctica/South_Pole	South Pole		南极		nan ji	nj
+201001035	Arctic/Longyearbyen	Longyearbyen	Norway	朗伊尔城	挪威	lang yi er cheng	lyec
+201001036	Asia/Almaty	Almaty	Kazakhstan	阿拉木图	哈萨克斯坦	a la mu tu	almt
+CD	Asia/Shanghai	No. 1 East Wangjing Road		望京东路1号	中国	wang jing dong lu yi hao	
+201001038	Africa/Asmera	Asmera	Mali	马萨瓦	马里	ma sa wa	msw
+201001039	Africa/Bamako	Bamako	Mali	巴马科	马里	ba ma ke	bmk
+201001040	Africa/Bangui	Bangui	Central African Republic	班基	中非	ban ji	bj
+201001041	Africa/Banjul	Banjul	Gambia	班珠尔	冈比亚	ban zhu er	bze
+201001042	Africa/Bissau	Bissau	Guinea-Bissau	比绍	几内亚比绍	bi shao	bs
+201000775	Africa/Bujumbura	Bujumbura	Burundi	布琼布拉	布隆迪	bu qiong bu la	bqbl
+201000317	Africa/Ceuta	Ceuta	Spain	休达	西班牙	xiu da	xd
+201001043	Africa/Douala	Douala	Cameroon	杜阿拉	喀麦隆	du a la	dal
+201001044	Africa/El_Aaiun	El-Aaiun	Western Sahara	阿尤恩	西撒哈拉	a you en	aye
+201001045	Africa/Juba	Juba	South Sudan	朱巴	南苏丹	zhu ba	zb
+201000696	Africa/Libreville	Libreville	Gabon	利伯维尔	加蓬	li bo wei er	lbwe
+201000744	Africa/Lome	Lome	Togo	洛美	多哥	luo mei	lm
+201000750	Africa/Luanda	Luanda	Angola	罗安达	安哥拉	luo an da	lad
+201001046	Africa/Lubumbashi	Lubumbashi	Democratic Republic of the Congo	卢本巴希	刚果民主共和国	lu ben ba xi	lbbx
+201000875	Africa/Lusaka	Lusaka	Zambia	卢萨卡	赞比亚	lu sa ka	lsk
+201000877	Africa/Malabo	Malabo	Equatorial Guinea	马拉博	赤道几内亚	ma la bo	mlb
+201000867	Africa/Maputo	Maputo	Mozambique	马普托	莫桑比克	ma pu tuo	mpt
+201001047	Africa/Mbabane	Mbabane	Swaziland	姆巴巴纳	斯威士兰	mu ba ba na	mbbn
+201000691	Africa/Monrovia	Monrovia	Liberia	蒙罗维亚	利比里亚	meng luo wei ya	mlwy
+201000911	Africa/Ndjamena	Ndjamena	Chad	恩贾梅纳	乍得	en jia mei na	ejmn
+201000758	Africa/Niamey	Niamey	Niger	尼亚美	尼日尔	ni ya mei	nym
+201000819	Africa/Nouakchott	Nouakchott	Mauritania	努瓦克肖特	毛里塔尼亚	nu wa ke xiao te	nwkxt
+201000782	Africa/Ouagadougou	Ouagadougou	Burkina Faso	瓦加杜古	布基纳法索	wa jia du gu	wjdg
+201000873	Africa/Porto-Novo	Porto-Novo	Benin	波多诺伏	贝宁	bo duo nuo fu	bdnf
+201001048	Africa/Windhoek	Windhoek	Namibia	温特和克	纳米比亚	wen te he ke	wthk
+201001049	America/Araguaina	Araguaina	Brazil	阿拉瓜伊纳	巴西	a la gua yi na	algyn
+201001050	America/Argentina/Catamarca	Catamarca	Argentina	卡塔马卡	阿根廷	ka ta ma ka	ktmk
+201000414	America/Argentina/Cordoba	Cordoba	Argentina	科尔多瓦	阿根廷	ke er duo wa	kedw
+201001051	America/Argentina/Jujuy	San Salvador de Jujuy	Argentina	圣萨尔瓦多-德胡胡伊	阿根廷	sheng sa er wa duo de hu hu yi	ssewddhhy
+201001052	Europe/Madrid	Calahorra	Spain	卡拉奥拉	西班牙	ka la ao la	klal
+201001053	America/Argentina/Rio_Gallegos	Rio Gallegos	Argentina	里奥加耶戈斯	阿根廷	li ao jia ye ge si	lajygs
+201001054	America/Argentina/Salta	Salta	Argentina	萨尔塔	阿根廷	sa er ta	set
+201001055	America/Argentina/San_Juan	San Juan	Argentina	圣胡安	阿根廷	sheng hu an	sha
+201001056	America/Argentina/San_Luis	San Luis	Argentina	圣路易斯	阿根廷	sheng lu yi si	slys
+201001057	America/Argentina/Tucuman	Tucuman	Argentina	圣米格尔-德图库曼	阿根廷	sheng mi ge er de tu ku man	smgedtkm
+201000423	America/Argentina/Ushuaia	Ushuaia	Argentina	乌斯怀亚	阿根廷	wu si huai ya	wshy
+201001058	America/Atikokan	Atikokan	Canada	阿蒂科肯	加拿大	a di ke ken	adkk
+201001059	America/Atka	Atka	United States	阿特卡	美国	a te ka	atk
+201001060	America/Bahia	Bahia	Brazil	巴伊亚	巴西	ba yi ya	byy
+201001061	America/Belem	Belem	Brazil	贝伦	巴西	bei lun	bl
+201001062	America/Blanc-Sablon	Blanc-Sablon	Canada	布朗萨布隆	加拿大	bu lang sa bu long	blsbl
+201001063	America/Boa_Vista	Boa Vista	Brazil	博阿维斯塔	巴西	bo a wei si ta	bawst
+201001064	America/Boise	Boise	United States	博伊西	美国	bo yi xi	byx
+201001065	America/Cambridge_Bay	Cambridge Bay	Canada	剑桥湾	加拿大	jian qiao wan	jqw
+201001066	America/Campo_Grande	Campo Grande	Brazil	大坎普	巴西	da kan pu	dkp
+201001067	America/Cayenne	Cayenne	French Guiana	卡宴	法属圭亚那	ka yan	ky
+201001068	America/Chihuahua	Chihuahua	Mexico	奇瓦瓦	墨西哥	qi wa wa	qww
+201001069	America/Coral_Harbour	Coral Harbour	Canada	科勒尔	加拿大	ke le er	kle
+201001070	America/Creston	Creston	Canada	克雷斯顿	加拿大	ke lei si dun	klsd
+201001071	America/Cuiaba	Cuiaba	Brazil	库亚坝	巴西	ku ya ba	kyb
+201001072	America/Dawson	Dawson	Canada	道森	加拿大	dao sen	ds
+201001073	America/Eirunepe	Eirunepe	Brazil	艾鲁内佩	巴西	ai lu nei pei	alnp
+201001074	America/Ensenada	Ensenada	Mexico	恩塞纳达	墨西哥	en sai na da	esnd
+201001075	America/Fort_Wayne	Fort Wayne	United States	韦恩堡	美国	wei en bao	web
+201001076	America/Glace_Bay	Glace Bay	Canada	格莱斯贝	加拿大	ge lai si bei	glsb
+201001077	America/Guadeloupe	Guadeloupe	France	瓜德罗普岛	法国	gua de luo pu dao	gdlpd
+201000714	America/Guayaquil	Guayaquil	Ecuador	瓜亚基尔	厄瓜多尔	gua ya ji er	gyje
+201001078	America/Hermosillo	Hermosillo	Mexico	埃莫西约	墨西哥	ai mo xi yue	amxy
+201001079	America/Inuvik	Inuvik	Canada	因纽维克	加拿大	yin niu wei ke	ynwk
+201001080	America/Iqaluit	Iqaluit	Canada	伊魁特	加拿大	yi kui te	ykt
+201001081	America/Juneau	Juneau	United States	朱诺	美国	zhu nuo	zn
+201001082	America/Kentucky/Monticello	Monticello	United States	蒙蒂塞洛	美国	meng di sai luo	mdsl
+201001083	America/Kralendijk	Kralendijk	Bonaire	克拉伦代克	波内赫	ke la lun dai ke	klldk
+201001084	America/Curacao	Willemstad	Curaçao	威廉斯塔德	库拉索	wei lian si ta de	wlstd
+201001085	America/Maceio	Maceio	Brazil	马塞约	巴西	ma sai yue	msy
+201001086	America/Manaus	Manaus	Brazil	玛瑙斯	巴西	ma nao si	mns
+201001087	America/Marigot	Marigot	Saint Martin	马里戈特	圣马丁岛	ma li ge te	mlgt
+201001088	America/Matamoros	Matamoros	Mexico	马塔莫罗斯	墨西哥	ma ta mo luo si	mtmls
+201001089	America/Mazatlan	Mazatlan	Mexico	马萨特兰	墨西哥	ma sa te lan	mstl
+201001090	America/Menominee	Menominee	United States	梅诺米尼	美国	mei nuo mi ni	mnmn
+201001091	America/Merida	Merida	Mexico	梅里达	墨西哥	mei li da	mld
+201001092	America/Miquelon	Saint-Pierre	Saint Pierre and Miquelon	圣皮埃尔	圣皮埃尔和密克隆群岛	sheng pi ai er	spae
+201001093	America/Moncton	Moncton	Canada	蒙克顿	加拿大	meng ke dun	mkd
+201001094	Europe/London	Plymouth	England	普利茅斯	英国	pu li mao si	plms
+201001095	America/Nipigon	Nipigon	Canada	尼皮贡	加拿大	ni pi gong	npg
+201001096	America/Nome	Nome	United States	诺姆	美国	nuo mu	nm
+201001097	America/Noronha	Noronha	Brazil	诺罗尼亚	巴西	nuo luo ni ya	nlny
+201001098	America/Ojinaga	Ojinaga	Mexico	奥希纳加	墨西哥	ao xi na jia	axnj
+201001099	America/Pangnirtung	Pangnirtung	Canada	庞纳唐	加拿大	pang na tang	pnt
+201001100	America/Paramaribo	Paramaribo	Surinam	帕拉马里博	苏里南	pa la ma li bo	plmlb
+201001101	America/Porto_Acre	Porto Acre	Brazil	阿克雷	巴西	a ke lei	akl
+201001102	America/Porto_Velho	Porto Velho	Brazil	韦柳港	巴西	wei liu gang	wlg
+201001103	America/Rankin_Inlet	Rankin Inlet	Canada	兰金因莱特	加拿大	lan jin yin lai te	ljylt
+201001104	America/Recife	Recife	Brazil	累西腓	巴西	lei xi fei	lxf
+201001105	America/Regina	Regina	Canada	里贾纳	加拿大	li jia na	ljn
+201001106	America/Rio_Branco	Rio Branco	Brazil	里约布兰科	巴西	li yue bu lan ke	lyblk
+201000418	America/Rosario	Rosario	Argentina	罗萨里奥	阿根廷	luo sa li ao	lsla
+201001107	America/Santarem	Santarem	Brazil	圣塔伦	巴西	sheng ta lun	stl
+201000507	America/Santiago	Santiago	Chile	圣地亚哥	智利	sheng di ya ge	sdyg
+201001108	America/Scoresbysund	Ittoqqortoormiit	Greenland	依托克托洛米特	格陵兰	yi tuo ke tuo luo mi te	ytktlmt
+201001109	America/Shiprock	San Juan County	United States	圣胡安县	美国	sheng hu an xian	shax
+201001110	America/Sitka	Sitka	United States	锡特卡	美国	xi te ka	xtk
+201001111	America/St_Vincent	Kingstown	St.Vincent and the Grenadines	金斯敦	圣文森特和格林纳丁斯	jin si dun	jsd
+201001112	America/Swift_Current	Swift Current	Canada	斯威夫特卡伦特	加拿大	si wei fu te ka lun te	swftklt
+201000831	America/Tegucigalpa	Tegucigalpa	Honduras	特古西加尔巴	洪都拉斯	te gu xi jia er ba	tgxjeb
+201001113	America/Thule	Thule	Greenland	卡纳克	格陵兰	ka na ke	knk
+201001114	America/Thunder_Bay	Thunder Bay	Canada	桑德贝	加拿大	sang de bei	sdb
+201001115	America/Tortola	Road Town	British Virgin Islands	罗德城	英属维尔京群岛	luo de cheng	ldc
+201001116	America/Virgin	Christiansted	U.S. Virgin Islands	克里斯琴斯特德	美属维尔京群岛	ke li si qin si te de	klsqstd
+201001117	America/Whitehorse	Whitehorse	Canada	白马市	加拿大	bai ma shi	bms
+201001118	America/Yakutat	Yakutat	United States	亚库塔特	美国	ya ku ta te	yktt
+201001119	America/Yellowknife	Yellowknife	Canada	耶洛奈夫	加拿大	ye luo nai fu	ylnf
+201001120	Antarctica/Casey	Casey Station	Antarctica	凯西站	南极洲	kai xi zhan	kxz
+201001121	Antarctica/Davis	Davis Station	Antarctica	戴维斯站	南极洲	dai wei si zhan	dwsz
+201001122	Antarctica/DumontDUrville	Dumont d'Urville Station	Antarctica	迪蒙迪维尔站	南极洲	di meng di wei er zhan	dmdwez
+201001123	Antarctica/Macquarie	Macquarie Island Station	Antarctica	麦夸里岛站	南极洲	mai kua li dao zhan	mkldz
+201001124	Antarctica/Mawson	Mawson Station	Antarctica	莫森站	南极洲	mo sen zhan	msz
+201001125	Antarctica/McMurdo	McMurdo Station	Antarctica	麦克默多站	南极洲	mai ke mo duo zhan	mkmdz
+201001126	Antarctica/Palmer	Palmer Station	Antarctica	帕尔默站	南极洲	pa er mo zhan	pemz
+201001127	Antarctica/Rothera	Rothera Research Station	Antarctica	罗瑟拉站	南极洲	luo se la zhan	lslz
+201001128	Antarctica/Syowa	Syowa Station	Antarctica	昭和站	南极洲	zhao he zhan	zhz
+201001129	Antarctica/Vostok	Vostok Station	Antarctica	沃斯托克站	南极洲	wo si tuo ke zhan	wstkz
+201001130	Asia/Aden	Aden	Yemen	亚丁	也门	ya ding	yd
+201001131	Asia/Aqtobe	Aqtobe	Kazakhstan	阿克托别	哈萨克斯坦	a ke tuo bie	aktb
+201000710	Asia/Ashgabat	Ashgabat	Turkmenistan	阿什哈巴德	土库曼斯坦	a shi ha ba de	ashbd
+201001132	Asia/Bishkek	Bishkek	Kirghizia	比什凯克	吉尔吉斯	bi shi kai ke	bskk
+201001133	Asia/Brunei	Bandar Seri Begawan	Brunei	斯里巴加湾市	文莱	si li ba jia wan shi	slbjws
+201001134	Asia/Choibalsan	Choibalsan	Mongolia	乔巴山	蒙古	qiao ba shan	qbs
+101040100	Asia/Chongqing	Chongqing	China	重庆	中国	chong qing	cq
+201000812	Asia/Colombo	Colombo	Sri Lanka	科伦坡	斯里兰卡	ke lun po	klp
+201001135	Asia/Dili	Dili	East Timor	帝力	东帝汶	di li	dl
+201000725	Asia/Dushanbe	Dushanbe	Tajikistan	杜尚别	塔吉克斯坦	du shang bie	dsb
+101050101	Asia/Harbin	Harbin	China	哈尔滨	中国	ha er bin	heb
+201001136	Asia/Hovd	Hovd	Mongolia	科布多	蒙古	ke bu duo	kbd
+201000227	Asia/Irkutsk	Irkutsk	Russia	伊尔库茨克	俄罗斯	yi er ku ci ke	yekck
+201001137	Asia/Jayapura	Jayapura	Indonesia	查亚普拉	印度尼西亚	cha ya pu la	cypl
+201001138	Asia/Kamchatka	Petropavlovsk-Kamchatsky	Russia	堪察加彼得罗巴甫洛夫斯克	俄罗斯	kan cha jia bi de luo ba fu luo fu si ke	kcjbdlbflfsk
+101130901	Asia/Shanghai	Kashgar	China	喀什	中国	ka shi	ks
+201001139	Asia/Krasnoyarsk	Krasnoyarsk	Russia	克拉斯诺雅茨克	俄罗斯	ke la si nuo ya ci ke	klsnyck
+201000200	Asia/Kuching	Kuching	Malaysia	古晋	马来西亚	gu jin	gj
+201001140	Asia/Magadan	Magadan	Russia	马加丹	俄罗斯	ma jia dan	mjd
+201001141	Asia/Makassar	Makassar	Indonesia	望加锡	印度尼西亚	wang jia xi	wjx
+201000735	Asia/Nicosia	Nicosia	Cyprus	尼科西亚	塞浦路斯	ni ke xi ya	nkxy
+201001142	Asia/Novokuznetsk	Novokuznetsk	Russia	新库兹涅茨克	俄罗斯	xin ku zi nie ci ke	xkznck
+201000239	Asia/Novosibirsk	Novosibirsk	Russia	新西伯利亚	俄罗斯	xin xi bo li ya	xxbly
+201000237	Asia/Omsk	Omsk	Russia	鄂木斯克	俄罗斯	e mu si ke	emsk
+201001143	Asia/Oral	Oral	Kazakhstan	奥拉尔	哈萨克斯坦	ao la er	ale
+201001144	Asia/Pontianak	Pontianak	Indonesia	坤甸	印度尼西亚	kun dian	kd
+101030100	Asia/Shanghai	Tianjin	China	天津	中国	tian jin	tj
+201001145	Asia/Sakhalin	Yuzhno Sakhalinsk	Russia	南萨哈林斯克	俄罗斯	nan sa ha lin si ke	nshlsk
+201000435	Asia/Samarkand	Samarkand	Uzbekistan	撒马尔罕	乌兹别克斯坦	sa ma er han	smeh
+201000440	Asia/Tashkent	Tashkent	Uzbekistan	塔什干	乌兹别克斯坦	ta shi gan	tsg
+201001146	Asia/Tbilisi	Tbilisi	Georgia	第比利斯	格鲁吉亚	di bi li si	dbls
+201000900	Asia/Thimbu	Thimphu	Bhutan	廷布	不丹	ting bu	tb
+101130101	Asia/Shanghai	Urumqi	China	乌鲁木齐	中国	wu lu mu qi	wlmq
+201000613	Asia/Vientiane	Vientiane	Laos	万象	老挝	wan xiang	wx
+201000231	Asia/Vladivostok	Vladivostok	Russia	海参崴	俄罗斯	hai can wei	hcw
+201001147	Asia/Yakutsk	Yakutsk	Russia	雅库茨克	俄罗斯	ya ku ci ke	ykck
+201000246	Asia/Yekaterinburg	Yekaterinburg	Russia	叶卡捷琳堡	俄罗斯	ye ka jie lin bao	ykjlb
+201000666	Asia/Yerevan	Yerevan	Armenia	埃里温	亚美尼亚	ai li wen	alw
+201001148	Atlantic/Azores	Ponta Delgada	Portugal	蓬塔德尔加达	葡萄牙	peng ta de er jia da	ptdejd
+201001149	Atlantic/Madeira	Funchal	Madeira	丰沙尔	马德拉	feng sha er	fse
+201001150	Atlantic/St_Helena	Jamestown	Saint Helena, Ascension and Tristan da Cunha	詹姆斯敦	圣赫勒拿、阿森松与特里斯坦达库尼亚	zhan mu si dun	zmsd
+201001151	Australia/Broken_Hill	Broken Hill	Australia	布罗肯希尔	澳大利亚	bu luo ken xi er	blkxe
+201001152	Australia/Currie	Currie	Australia	库利	澳大利亚	ku li	kl
+201001153	Australia/Eucla	Eucla	Australia	尤克拉	澳大利亚	you ke la	ykl
+201001154	Australia/Hobart	Hobart	Australia	霍巴特	澳大利亚	huo ba te	hbt
+201001155	Australia/Lindeman	Lindeman Island	Australia	林德曼岛	澳大利亚	lin de man dao	ldmd
+201001156	Brazil/DeNoronha	Fernando de Noronha	Brazil	费尔南多·迪诺罗尼亚群岛	巴西	fei er nan duo di nuo luo ni ya dao	fenddnlnyd
+201001157	Europe/Kaliningrad	Kaliningrad	Russia	加里宁格勒	俄罗斯	jia li ning ge le	jlngl
+201000804	Europe/Ljubljana	Ljubljana	Slovenia	卢布尔雅那	斯洛文尼亚	lu bu er ya na	lbeyn
+201001158	Europe/Mariehamn	Mariehamn	Åland Island	玛丽港	奥兰群岛	ma li gang	mlg
+201001159	Europe/Podgorica	Podgorica	Montenegro	波德戈里察	黑山	bo de ge li cha	bdglc
+201000250	Europe/Samara	Samara	Russia	萨马拉	俄罗斯	sa ma la	sml
+201001160	Europe/Tirane	Tirana	Albania	地拉那	阿尔巴尼亚	di la na	dln
+201001161	Europe/Tiraspol	Tiraspol	Moldova	蒂拉斯波尔	摩尔多瓦	di la si bo er	dlsbe
+201001162	Europe/Uzhgorod	Uzhgorod	Ukraine	乌日霍罗德	乌克兰	wu ri huo luo de	wrhld
+201001163	Europe/Vaduz	Vaduz	Liechtenstein	瓦杜兹	列支敦斯登	wa du zi	wdz
+201001164	Europe/Volgograd	Volgograd	Russia	伏尔加格勒	俄罗斯	fu er jia ge le	fejgl
+201001165	Europe/Zaporozhye	Zaporizhia	Ukraine	扎波罗热	乌克兰	zha bo luo re	zblr
+201001166	Indian/Christmas	Flying Fish Cove	Australia	飞鱼湾	澳大利亚	fei yu wan	fyw
+201001167	Indian/Cocos	West Island	Australia	西岛	澳大利亚	xi dao	xd
+201001168	Indian/Comoro	Moroni	Comoros	莫洛尼	科摩罗	mo luo ni	mln
+201001169	Indian/Kerguelen	Port-aux-Français	French Southern and Antarctic Lands	法兰西港	法属南部领地	fa lan xi gang	flxg
+201001170	Indian/Mahe	Mahe Island	Seychelles	马埃岛	塞舌尔	ma ai dao	mad
+201001171	Indian/Mayotte	Mamoudzou	Mayotte	马穆楚	马约特岛	ma mu chu	mmc
+201001172	Indian/Reunion	Saint Denis	Reunion Island	圣但尼	留尼旺岛	sheng dan ni	sdn
+201000869	Pacific/Apia	Apia	Samoa	阿皮亚	萨摩亚	a pi ya	apy
+201001173	Pacific/Chatham	Chatham Island	New Zealand	查塔姆岛	新西兰	cha ta mu dao	ctmd
+201001174	Pacific/Chuuk	Chuuk	Micronesia	楚克	密克罗尼西亚	chu ke	ck
+201001175	Pacific/Efate	Efate	Vanuatu	埃法特岛	瓦努阿图	ai fa te dao	aftd
+201001176	Pacific/Enderbury	Enderbury Island	Kiribati	恩德伯里岛	基里巴斯	en de bo li dao	edbld
+201001177	Pacific/Fakaofo	Fakaofo	Tokelau	法考福环礁	托克劳	fa kao fu huan jiao	fkfhj
+201001178	Pacific/Funafuti	Funafuti	Tuvalu	富纳富提	图瓦卢	fu na fu ti	fnft
+201001179	Pacific/Galapagos	Galapagos Islands	Ecuador	加拉帕戈斯群岛	厄瓜多尔	jia la pa ge si qun dao	jlpgsqd
+201001180	Pacific/Gambier	Gambier Islands	French Polynesia	甘比尔群岛	法属波利尼西亚	gan bi er qun dao	gbeqd
+201001181	Pacific/Guadalcanal	Guadalcanal	Solomon Islands	瓜达尔卡纳尔岛	所罗门群岛	gua da er ka na er dao	gdekned
+201001182	Pacific/Johnston	Johnston Atoll	United States	约翰斯顿环礁	美国	yue han si dun huan jiao	yhsdhj
+201001183	Pacific/Kosrae	Kosrae	Micronesia	科斯雷	密克罗尼西亚	ke si lei	ksl
+201001184	Pacific/Kwajalein	Kwajalein Atoll	Marshall Islands	瓜加林环礁	马绍尔群岛	gua jia lin huan jiao	gjlhj
+201000891	Pacific/Majuro	Majuro	Marshall Islands	马朱罗	马绍尔群岛	ma zhu luo	mzl
+201001185	Pacific/Marquesas	Marquesas	French Polynesia	马克萨斯群岛	法属波利尼西亚	ma ke sa si qun dao	mkssqd
+201001186	Pacific/Niue	Alofi	Niue	阿洛菲	纽埃	a luo fei	alf
+201001187	Pacific/Norfolk	Norfolk Island	Australia	诺福克岛	澳大利亚	nuo fu ke dao	nfkd
+201001188	Pacific/Pago_Pago	Pago Pago	American Samoa	帕果-帕果	美属萨摩亚	pa guo pa guo	pgpg
+201001189	Pacific/Palau	Koror	Palau	科罗尔	帕劳	ke luo er	kle
+201001190	Pacific/Palau	Melekeok	Palau	梅莱凯奥克	帕劳	mei lai kai ao ke	mlkak
+201001191	Pacific/Pitcairn	Adamstown	Pitcairn Islands	亚当斯敦	皮特凯恩群岛	ya dang si dun	ydsd
+201001192	Pacific/Pohnpei	Pohnpei	Micronesia	波纳佩	密克罗尼西亚	bo na pei	bnp
+201000769	Pacific/Port_Moresby	Port Moresby	Papua New Guinea	莫尔兹比港	巴布亚新几内亚	mo er zi bi gang	mezbg
+201001193	Pacific/Rarotonga	Rarotonga	Cook Islands	拉罗汤加	库克群岛	la luo tang jia	lltj
+201001194	Pacific/Saipan	Saipan	Northern Mariana Islands	塞班岛	北马里亚纳群岛	sai ban dao	sbd
+201001195	Pacific/Tarawa	Tarawa	Kiribati	塔拉瓦	基里巴斯	ta la wa	tlw
+201000822	Pacific/Tongatapu	Nuku'alofa	Tonga	努库阿洛法	汤加	nu ku a luo fa	nkalf
+201001196	Pacific/Wallis	Mata-Utu	Wallis and Futuna	马塔乌图	瓦利斯群岛和富图纳群岛	ma ta wu tu	mtwt
+201000252	W-SU	St. Petersburg	Russia	圣彼得堡	俄罗斯	sheng bi de bao	sbdb
+201000829	WET	Tórshavn	Faroe Islands	托尔斯港	法罗群岛	tuo er si gang	tesg
+201000555	WET	Cork	Ireland	科克	爱尔兰	ke ke	kk
+201001197	America/New_York	Acton	United States	阿克顿	美国	a ke dun	akd
+201000655	Asia/Dubai	Abu Dhabi	U.A.E	阿布扎比	阿联酋	a bu zha bi	abzb
+201001198	America/Adak	Adak	United States	埃达克	美国	ai da ke	adk
+201001199	Africa/Cairo	Alexandria	Egypt	亚历山大港	埃及	ya li shan da gang	ylsdg
+201001034	Pacific/Auckland	Amundsen-Scott Station	Antarctic	阿蒙森-斯科特南极站	南极	a meng sen si ke te nan ji zhan	amssktnjz
+201000520	Europe/Brussels	Antwerp	Belgium	安特卫普	比利时	an te wei pu	atwp
+201000474	Asia/Almaty	Astana	Kazakhstan	阿斯塔纳	哈萨克斯坦	a si ta na	astn
+201001201	America/Blanc-Sablon	Basse-Terre	Guadeloupe	巴斯特尔	瓜德罗普	ba si te er	bste
+201000277	Europe/Rome	Bari	Italy	巴里	意大利	ba li	bl
+201001202	America/St_Kitts	Basseterre	Saint Kitts and Nevis	巴斯特尔	圣基茨和尼维斯	ba si te er	bste
+201001203	America/Los_Angeles	Benicia	United States	贝尼西亚	美国	bei ni xi ya	bnxy
+201001204	America/Los_Angeles	Berkeley	United States	伯克利	美国	bo ke li	bkl
+201001205	America/New_York	Berkeley Heights	United States	伯克利海茨	美国	bo ke li hai ci	bklhc
+201000573	Europe/Zurich	Bern	Switzerland	伯尔尼	瑞士	bo er ni	ben
+201001206	America/New_York	Blacksburg	United States	布莱克斯堡	美国	bu lai ke si bao	blksb
+201001207	Europe/Rome	Bologna	Italy	博洛尼亚	意大利	bo luo ni ya	blny
+201000767	America/Barbados	Bridgetown	Barbados	布里奇顿	巴巴多斯	bu li qi dun	blqd
+201001208	America/Los_Angeles	Burlingame	United States	柏林盖姆	美国	bo lin gai mu	blgm
+201001209	Europe/London	Cardiff	Wales	加迪夫	威尔士	jia di fu	jdf
+201001210	America/St_Lucia	Castries	Saint Lucia	卡斯特里	圣卢西亚岛	ka si te li	kstl
+201001211	Europe/Rome	Catanzaro	Italy	卡坦扎罗	意大利	ka tan zha luo	ktzl
+201000063	America/New_York	Charlotte	United States	夏洛特	美国	xia luo te	xlt
+201001212	America/St_Thomas	Charlotte Amalie	U.S. Virgin Islands	夏洛特阿马利亚	美属维尔京群岛	xia luo te a ma li ya	xltamly
+101270101	Asia/Chongqing	Chengdu	China	成都	中国	cheng du	cd
+201000374	Asia/Kolkata	Chennai	India	金奈	印度	jin nai	jn
+201000546	Asia/Bangkok	Chiang Mai	Thailand	清迈	泰国	qing mai	qm
+201001213	Asia/Yakutsk	Chita	Russia	赤塔	俄罗斯	chi ta	ct
+201001214	America/Grand_Turk	Cockburn Town	Turks and Caicos Islands	科伯恩城	特克斯和凯科斯群岛	ke bo en cheng	kbec
+201001215	Europe/Rome	Crotone	Italy	克罗托内	意大利	ke luo tuo nei	kltn
+201001216	PST8PDT	Cupertino	United States	库比蒂诺	美国	ku bi di nuo	kbdn
+201001217	America/Los_Angeles	Daly City	United States	戴利城	美国	dai li cheng	dlc
+201001218	America/New_York	Decatur	United States	迪凯特	美国	di kai te	dkt
+201001219	Indian/Chagos	Diego Garcia	British Indian Ocean Territory	迭戈加西亚岛	英属印度洋领地	die ge jia xi ya dao	dgjxyd
+201001220	Europe/London	Douglas	Isle of Man	道格拉斯	马恩岛	dao ge la si	dgls
+201001221	Europe/London	Edinburgh	Scotland	爱丁堡	苏格兰	ai ding bao	adb
+201001222	America/Denver	El Paso	United States	厄尔巴索	美国	e er ba suo	eebs
+201000282	Europe/Rome	Florence	Italy	佛罗伦萨	意大利	fo luo lun sa	flls
+201001223	America/Dawson_Creek	Fort St. John	Canada	圣约翰堡	加拿大	sheng yue han bao	syhb
+201001224	America/Martinique	Fort-de-France	Martinique	法兰西堡	马提尼克	fa lan xi bao	flxb
+201001225	America/Los_Angeles	Foster City	United States	福斯特市	美国	fu si te shi	fsts
+201001226	America/Los_Angeles	Fremont	United States	菲蒙市	美国	fei meng shi	fms
+201000576	Europe/Zurich	Geneva	Switzerland	日内瓦	瑞士	ri nei wa	rnw
+201000286	Europe/Rome	Genoa	Italy	热那亚	意大利	re na ya	rny
+201001227	America/Cayman	Georgetown	Guyana	乔治城	圭亚那	qiao zhi cheng	qzc
+201001228	America/Nassau	George Town	Cayman Island	乔治城	开曼群岛	qiao zhi cheng	qzc
+201000563	Europe/Stockholm	Gothenburg	Sweden	哥德堡	瑞典	ge de bao	gdb
+201001229	Atlantic/South_Georgia	Grytviken	South Georgia and the South Sandwich Islands	古利德维肯	南乔治亚岛和南桑威奇群岛	gu li de wei ken	gldwk
+201001230	America/Guadeloupe	Gustavia	Saint Barthelemy	古斯塔维亚	圣巴瑟米	gu si ta wei ya	gstwy
+201000268	Europe/Berlin	Hamburg	Germany	汉堡	德国	han bao	hb
+201001231	Atlantic/Bermuda	Hamilton	Bermuda	哈密尔顿	百慕大	ha mi er dun	hmed
+201001232	America/Goose_Bay	Happy Valley-Goose Bay	Canada	古斯贝	加拿大	gu si bei	gsb
+201001233	America/Los_Angeles	Healdsburg	United States	希尔兹堡	美国	xi er zi bao	xezb
+101220101	Asia/Chongqing	Hefei	China	合肥	中国	he fei	hf
+201001234	Europe/Athens	Heraklion	Greece	伊拉克里翁	希腊	yi la ke li weng	ylklw
+201000780	Pacific/Guadalcanal	Honiara	Solomon Islands	霍尼亚拉	所罗门群岛	huo ni ya la	hnyl
+201001235	Pacific/Kiritimati	Kanton Island	Kiribati	阿巴里灵阿环礁	基里巴斯	a ba li ling a huan jiao	abllahj
+201000357	Asia/Kolkata	Kolkata	India	加尔各答	印度	jia er ge da	jegd
+201001236	Europe/Warsaw	Krakow	Poland	克拉科夫	波兰	ke la ke fu	klkf
+201001237	Asia/Qyzylorda	Kyzylorda	Kazakhstan	克孜勒奥尔达	哈萨克斯坦	ke zi le ao er da	kzlaed
+201001238	America/Argentina/Buenos_Aires	La Rioja	Argentina	拉里奥哈	阿根廷	la li ao ha	llah
+201000010	Asia/Chongqing	Lhasa	China	拉萨	中国	la sa	ls
+201001239	America/Chicago	Little Rock	United States	小石城	美国	xiao shi cheng	xsc
+201001240	America/Los_Angeles	Los Altos	United States	洛斯阿尔托斯	美国	luo si a er tuo si	lsaets
+201001241	America/Los_Angeles	Los Gatos	United States	洛斯加托斯	美国	luo si jia tuo si	lsjts
+201001242	America/Blanc-Sablon	Lower Prince's Quarter	Sint Maarten	下太子区	荷属圣马丁	xia tai zi qu	xtzq
+201000314	Europe/Paris	Lyon	France	里昂	法国	li ang	la
+201000893	Indian/Maldives	Malé	Maldives	马累	马尔代夫	ma lei	ml
+201001243	Europe/Stockholm	Malmo	Sweden	马尔摩	瑞典	ma er mo	mem
+201000778	Asia/Bahrain	Manama	Bahrain	麦纳麦	巴林	mai na mai	mnm
+201000312	Europe/Paris	Marseille	France	马赛	法国	ma sai	ms
+201000528	Asia/Baghdad	Mecca	Saudi Arabia	麦加	沙特阿拉伯	mai jia	mj
+201001244	America/Los_Angeles	Menlo Park	United States	门洛帕克	美国	men luo pa ke	mlpk
+201001245	Europe/Rome	Messina	Italy	墨西拿	意大利	mo xi na	mxn
+201001246	America/Chicago	Milbank	United States	米尔班克	美国	mi er ban ke	mebk
+201001247	America/Los_Angeles	Monterey	United States	蒙特利	美国	meng te li	mtl
+201001248	America/New_York	Montpelier	United States	蒙彼利埃	美国	meng bi li ai	mbla
+101190101	Asia/Chongqing	Nanjing	China	南京	中国	nan jing	nj
+201001249	America/Los_Angeles	Napa	United States	纳帕	美国	na pa	np
+201000284	Europe/Rome	Naples	Italy	那不勒斯	意大利	na bu le si	nbls
+201001250	Europe/Zurich	Naters	Switzerland	纳特	瑞士	na te	nt
+201000359	Asia/Kolkata	New Delhi	India	新德里	印度	xin de li	xdl
+201001251	America/Los_Angeles	Novato	United States	诺瓦托	美国	nuo wa tuo	nwt
+201001252	America/Godthab	Nuuk	Greenland	努克	格陵兰	nu ke	nk
+201001253	America/Los_Angeles	Oakland	United States	奥克兰	美国	ao ke lan	akl
+201001254	America/Chicago	Omaha	United States	奥马哈	美国	ao ma ha	amh
+201001255	America/Aruba	Oranjestad	Aruba	奥拉涅斯塔德	阿鲁巴	ao la nie si ta de	alnstd
+201001256	America/Los_Angeles	Pacifica	United States	帕西菲卡	美国	pa xi fei ka	pxfk
+201000292	Europe/Rome	Palermo	Italy	巴勒莫	意大利	ba le mo	blm
+201001257	America/Los_Angeles	Palo Alto	United States	帕洛阿尔托	美国	pa luo a er tuo	plaet
+201001258	Asia/Yekaterinburg	Perm	Russia	彼尔姆	俄罗斯	bi er mu	bem
+201001259	America/Los_Angeles	Petaluma	United States	佩塔卢马	美国	pei ta lu ma	ptlm
+201001260	America/Los_Angeles	Pleasanton	United States	普莱森顿	美国	pu lai sen dun	plsd
+201000821	Indian/Mauritius	Port Louis	Mauritius	路易港	毛里求斯	lu yi gang	lyg
+201000670	Atlantic/Cape_Verde	Praia	Cape Verde	普拉亚	佛得角	pu la ya	ply
+201001261	Europe/Belgrade	Pristina	Kosovo	普里什蒂纳	科索沃	pu li shi di na	plsdn
+201001262	America/Mexico_City	Puerto Vallarta	Mexico	巴亚尔塔港	墨西哥	ba ya er ta gang	byetg
+101120201	Asia/Chongqing	Qingdao	China	青岛	中国	qing dao	qd
+201000708	America/Guayaquil	Quito	Ecuador	基多	厄瓜多尔	ji duo	jd
+201000790	Africa/Casablanca	Rabat	Morocco	拉巴特	摩洛哥	la ba te	lbt
+201001263	America/Rainy_River	Rainy River	Canada	雷尼河	加拿大	lei ni he	lnh
+201001264	America/Los_Angeles	Redwood City	United States	雷德伍德城	美国	lei de wu de cheng	ldwdc
+201001265	America/Resolute	Resolute	Canada	雷索卢特	加拿大	lei suo lu te	lslt
+201001266	Pacific/Gambier	Rikitea	French Polynesia	里基提亚	法属波利尼西亚	li ji ti ya	ljty
+201001267	America/Dominica	Roseau	Dominica	罗索	多米尼加	luo suo	ls
+201001268	Europe/Guernsey	Saint Peter Port	Guernsey	圣彼得港	根西岛	sheng bi de gang	sbdg
+201000248	America/Bahia	Salvador	Brazil	萨尔瓦多	巴西	sa er wa duo	sewd
+201000495	Europe/Vienna	Salzburg	Austria	萨尔茨堡	奥地利	sa er ci bao	secb
+201001269	America/Los_Angeles	San Bruno	United States	圣彼得港	美国	sheng bi de gang	sbdg
+201001270	America/Los_Angeles	San Carlos	United States	圣卡洛斯	美国	sheng ka luo si	skls
+201001271	America/Los_Angeles	San Jose	United States	圣何塞	美国	sheng he sai	shs
+201000827	America/Puerto_Rico	San Juan	Puerto Rico	圣胡安	波多黎各	sheng hu an	sha
+201001272	America/Los_Angeles	San Leandro	United States	圣莱安德罗	美国	sheng lai an de luo	sladl
+201001273	America/Los_Angeles	San Mateo	United States	圣马特奥市	美国	sheng ma te ao shi	smtas
+201001274	America/Los_Angeles	San Pablo	United States	圣巴勃罗	美国	sheng ba bo luo	sbbl
+201001275	America/Los_Angeles	San Rafael	United States	圣拉斐尔	美国	sheng la fei er	slfe
+201001276	America/Los_Angeles	San Ramon	United States	圣拉蒙	美国	sheng la meng	slm
+201001277	America/Los_Angeles	Santa Clara	United States	圣克拉拉	美国	sheng ke la la	skll
+201001278	America/Santa_Isabel​	Santa Cruz	United States	圣克鲁兹	美国	sheng ke lu zi	sklz
+201001279	America/Araguaina	Santa Isabel	Mexico	圣伊萨贝尔	墨西哥	sheng yi sa bei er	sysbe
+101070101	Asia/Chongqing	Shenyang	China	沈阳	中国	shen yang	sy
+101280601	Asia/Chongqing	Shenzhen	China	深圳	中国	shen zhen	sz
+201001280	America/Denver	Shiprock	United States	希普罗克	美国	xi pu luo ke	xplk
+201001281	America/Chicago	Sioux Falls	United States	苏福尔斯	美国	su fu er si	sfes
+201001282	America/Grenada	St. Georges	Grenada	圣乔治	格林纳达	sheng qiao zhi	sqz
+201001283	Europe/London	St. Helier	Bailiwick of Jersey	圣艾利耶	泽西行政区	sheng ai li ye	saly
+201001284	America/Los_Angeles	Sunnyvale	United States	森尼韦尔	美国	sen ni wei er	snwe
+201001285	Pacific/Fiji	Suva	Fiji	苏瓦	斐济	su wa	sw
+201001286	America/Anguilla	The Valley	Anguilla	山谷市	安圭拉岛	shan gu shi	sgs
+201001287	Europe/Athens	Thessaloniki	Greece	塞萨洛尼基	希腊	sai sa luo ni ji	sslnj
+201001288	Europe/Paris	Tréhet	France	特雷埃	法国	te lei ai	tla
+201000310	Europe/Rome	Turin	Italy	都灵	意大利	du ling	dl
+201001289	UTC	UTC		协调世界时		xie tiao shi jie shi	xtsjs
+201001290	America/Los_Angeles	Vallejo	United States	委利贺	美国	wei li he	wlh
+201000896	Europe/Malta	Valleta	Malta	瓦莱塔	马耳他	wa lai ta	wlt
+201000296	Europe/Rome	Verona	Italy	维罗纳	意大利	wei luo na	wln
+201001291	Pacific/Chatham	Waitangi	New Zealand	怀唐伊	新西兰	huai tang yi	hty
+201001292	America/Los_Angeles	Walnut Creek	United States	核桃溪市	美国	he tao xi shi	htxs
+201000209	Pacific/Auckland	Wellington	New Zealand	惠灵顿	新西兰	hui ling dun	hld
+201000852	UTC	Yamoussoukro	Cote d'Ivoire	亚穆苏克罗	科特迪瓦	ya mu su ke luo	ymskl
+201000603	Asia/Rangoon	Yangon	Burma	仰光	缅甸	yang guang	yg
+201000712	Africa/Douala	Yaounde	Cameroon	雅温德	喀麦隆	ya wen de	ywd
+201001293	Pacific/Norfolk	Kingston	Norfolk Island	金斯敦	诺福克岛	jin si dun	jsd
+201000125	America/Montreal	Quebec City	Canada	魁北克市	加拿大	kui bei ke shi	kbks
+201000266	Europe/Berlin	Düsseldorf	Germany	杜塞尔多夫	德国	du sai er duo fu	dsedf
+CL	Asia/Shanghai	Beijing Greenland Center		北京绿地中心	中国	bei jing lv di zhong xin	
+CMZW	Asia/Chongqing	No.99 Mengzhuiwan Bystreet		猛追湾横街99号	中国	meng zhui wan heng jie 99 hao	
+CSM	Asia/Chongqing	Shimao Plaza, Chengdu		成都世茂大厦	中国	cheng du shi mao da sha	
+CLT	Asia/Chongqing	Longtan Industrial Park, Chengdu		成都龙潭工业园	中国	cheng du long tan gong ye yuan	
+CSMG	Asia/Shanghai	China Digital Kingdom		中国数码港大厦	中国	zhong guo shu ma gang da sha	
+CWJB	Asia/Shanghai	No.1 North Wangjing Road		望京北路1号	中国	wang jing bei lu yi hao	

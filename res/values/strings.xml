@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Clock</string>
+    <string name="tab_world_clock">World Clock</string>
+    <string name="tab_alarm">Alarm</string>
+    <string name="tab_stopwatch">Stopwatch</string>
+    <string name="tab_timer">Timer</string>
+
+    <string name="local_time">Local time</string>
+    <string name="no_alarm">No alarm</string>
+    <string name="alarm_all_off">No enabled alarm</string>
+    <string name="new_alarm">New alarm</string>
+    <string name="edit_alarm">Edit alarm</string>
+    <string name="delete_alarm">Delete alarm</string>
+    <string name="alarm_repeat">Repeat</string>
+    <string name="alarm_ringtone">Ringtone</string>
+    <string name="alarm_vibrate">Vibrate</string>
+    <string name="alarm_label">Label</string>
+    <string name="alarm_default_label">Alarm</string>
+    <string name="alarm_never">Never</string>
+    <string name="alarm_everyday">Every day</string>
+    <string name="alarm_weekdays">Weekdays</string>
+    <string name="alarm_weekends">Weekends</string>
+    <string name="alarm_workdays_holiday">Workdays (holidays)</string>
+    <string name="alarm_follow_holiday">Follow statutory holidays &amp; workdays</string>
+    <string name="day_mon">Monday</string>
+    <string name="day_tue">Tuesday</string>
+    <string name="day_wed">Wednesday</string>
+    <string name="day_thu">Thursday</string>
+    <string name="day_fri">Friday</string>
+    <string name="day_sat">Saturday</string>
+    <string name="day_sun">Sunday</string>
+    <string name="day_mon_short">Mon</string>
+    <string name="day_tue_short">Tue</string>
+    <string name="day_wed_short">Wed</string>
+    <string name="day_thu_short">Thu</string>
+    <string name="day_fri_short">Fri</string>
+    <string name="day_sat_short">Sat</string>
+    <string name="day_sun_short">Sun</string>
+
+    <string name="alarm_count_over_limit">Alarm limit reached (36). Delete an existing alarm first.</string>
+    <string name="city_count_over_limit">City limit reached (20). Delete an existing city first.</string>
+    <string name="stopwatch_lap_over_limit">Lap limit reached (100).</string>
+
+    <string name="delete_alarms_title">Delete selected alarms?</string>
+    <string name="delete_cities_title">Delete selected world clocks?</string>
+    <string name="confirm_delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+
+    <string name="close_repeat_alarm_title">Turning off a repeating alarm</string>
+    <string name="skip_today_once">Turn off only today (%1$s)</string>
+    <string name="skip_tomorrow_once">Turn off only tomorrow (%1$s)</string>
+    <string name="skip_date_once">Turn off only on %1$s</string>
+    <string name="turn_off_repeat_alarm">Turn off this repeating alarm</string>
+    <string name="alarm_skipped_once">Skipped once</string>
+
+    <string name="left_time_lt_1min">&lt; 1 min left</string>
+    <string name="left_time">%1$d hr %2$d min left</string>
+    <string name="left_time_1hour">%1$d hr left</string>
+    <string name="left_time_1hours">%1$d hrs left</string>
+    <string name="left_time_less_1hour">%1$d min left</string>
+    <string name="left_time_less_1hours">%1$d mins left</string>
+    <string name="left_times">%1$d hrs %2$d mins left</string>
+    <string name="left_times_hours">%1$d hrs %2$d min left</string>
+    <string name="left_times_mins">%1$d hr %2$d mins left</string>
+
+    <string name="ringtone_silent">None</string>
+    <string name="ringtone_default">Default ringtone</string>
+    <string name="ringtone_pick_audio">Choose local audio</string>
+    <string name="ringtone_playlist_section">Playlist (random track)</string>
+    <string name="ringtone_playlist_summary">%1$d songs in playlist</string>
+    <string name="ringtone_custom">Custom audio</string>
+
+    <string name="search_city_hint">Search city or country</string>
+    <string name="empty_search_message">No matching cities</string>
+    <string name="added_city"> (added)</string>
+    <string name="day_today">Today</string>
+    <string name="day_yesterday">Yesterday</string>
+    <string name="day_tomorrow">Tomorrow</string>
+    <string name="same_time">Same time</string>
+    <string name="ahead_hours">%1$s hr ahead</string>
+    <string name="behind_hours">%1$s hr behind</string>
+
+    <string name="stopwatch_guide_switch">Start/Stop</string>
+    <string name="stopwatch_guide_lap">Mark</string>
+    <string name="stopwatch_guide_reset">Reset</string>
+    <string name="stopwatch_click_describe">Tap to start timing</string>
+    <string name="stopwatch_record_to_save">Hold to Copy or Share</string>
+    <string name="copy_stopwatch_record">Copy lap records</string>
+    <string name="stopwatch_record_saved">Lap records copied to clipboard</string>
+    <string name="stopwatch_screen_on">Screen Timeout Disabled</string>
+    <string name="stopwatch_screen_off">Screen Timeout Enabled</string>
+
+    <string name="timer_scroll_describe">Scroll</string>
+    <string name="timer_running_title">Timer</string>
+    <string name="timer_running_text">Remaining %1$s</string>
+    <string name="timer_paused_text">Paused · %1$s</string>
+    <string name="timer_notice">Notice</string>
+    <string name="timer_finished_min">Timer of %1$d min finished</string>
+    <string name="timer_finished_min_sec">Timer of %1$d min %2$d sec finished</string>
+    <string name="timer_finished_sec">Timer of %1$d sec finished</string>
+
+    <string name="alarm_alert_snooze">Snooze</string>
+    <string name="alarm_alert_dismiss">Dismiss</string>
+    <string name="alarm_alert_slide_dismiss">Slide up to dismiss alarm</string>
+    <string name="alarm_notify_snooze_label">%1$s (Snoozed)</string>
+    <string name="alarm_notify_snooze_text">Alarm snoozed until %1$s</string>
+    <string name="alarm_cancel_snooze">Cancel</string>
+    <string name="alarm_silenced_notice">Alarm silenced after %1$d min</string>
+
+    <string name="channel_alarm_alert">Alarm alerts</string>
+    <string name="channel_alarm_snooze">Snoozed alarms</string>
+    <string name="channel_timer_running">Running timer</string>
+    <string name="channel_timer_done">Timer finished</string>
+
+    <string name="weather_sunny">Sunny</string>
+    <string name="weather_cloudy">Cloudy</string>
+    <string name="weather_overcast">Overcast</string>
+    <string name="weather_rain">Rain</string>
+    <string name="weather_snow">Snow</string>
+    <string name="weather_fog">Fog</string>
+    <string name="weather_haze">Haze</string>
+    <string name="weather_sleet">Sleet</string>
+    <string name="weather_storm">Storm</string>
+</resources>

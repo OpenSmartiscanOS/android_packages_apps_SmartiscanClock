@@ -1,0 +1,49 @@
+// P4.1: org.smartiscan.clock, a 1:1 rewrite of the A11 ClockSmartisan app (World Clock, Alarm,
+// Stopwatch, Timer). Public API only (sdk_version: current) plus Smartiscan SDK and UI libraries.
+// Overrides LineageOS DeskClock when SMARTISCAN_CLOCK=1 (vendor/smartiscan).
+
+package {
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
+android_app {
+    name: "SmartiscanClock",
+    srcs: ["src/**/*.kt"],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+    sdk_version: "current",
+    min_sdk_version: "36",
+    libs: [
+        "org.smartiscan.ui.stubs",
+        "org.smartiscan.sdk.stubs",
+    ],
+    uses_libs: [
+        "org.smartiscan.ui",
+        "org.smartiscan.sdk",
+    ],
+    system_ext_specific: true,
+    privileged: true,
+    certificate: "platform",
+    overrides: ["DeskClock"],
+    required: [
+        "privapp-permissions-org.smartiscan.clock.xml",
+        "default-permissions-org.smartiscan.clock.xml",
+    ],
+    optimize: {
+        enabled: false,
+    },
+}
+
+prebuilt_etc {
+    name: "privapp-permissions-org.smartiscan.clock.xml",
+    src: "privapp-permissions-org.smartiscan.clock.xml",
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "default-permissions-org.smartiscan.clock.xml",
+    src: "default-permissions-org.smartiscan.clock.xml",
+    sub_dir: "default-permissions",
+    system_ext_specific: true,
+}
