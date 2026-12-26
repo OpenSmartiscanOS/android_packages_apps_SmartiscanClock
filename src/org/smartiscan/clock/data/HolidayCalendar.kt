@@ -12,7 +12,7 @@ import java.util.TimeZone
 /**
  * Chinese statutory holiday / make-up workday resolver (ClockSmartisan-03).
  *
- * Queries future P4.3 Smartiscan Calendar holiday provider first
+ * Queries the Smartiscan Calendar holiday provider first
  * (`content://org.smartiscan.calendar.holidays/julianday/<julianDay>`), falling back to a
  * built-in 2025–2027 Chinese statutory holiday & adjusted workday table.
  */
@@ -57,14 +57,14 @@ object HolidayCalendar {
         addRange(2026, 10, 1, 7, DayType.HOLIDAY)
         addDays(DayType.MAKEUP_WORKDAY, 20260920, 20261010)
 
-        // 2027 (statutory baseline)
+        // 2027, State Council General Office notice of 2026-11-05.
         addRange(2027, 1, 1, 3, DayType.HOLIDAY)
-        addRange(2027, 2, 5, 11, DayType.HOLIDAY)
-        addDays(DayType.MAKEUP_WORKDAY, 20270206, 20270214)
+        addRange(2027, 2, 5, 13, DayType.HOLIDAY)
+        addDays(DayType.MAKEUP_WORKDAY, 20270131, 20270214, 20270508, 20270926, 20271009)
         addRange(2027, 4, 3, 5, DayType.HOLIDAY)
         addRange(2027, 5, 1, 5, DayType.HOLIDAY)
-        addRange(2027, 6, 9, 11, DayType.HOLIDAY)
-        addRange(2027, 9, 15, 17, DayType.HOLIDAY)
+        addRange(2027, 6, 9, 9, DayType.HOLIDAY)
+        addRange(2027, 9, 15, 15, DayType.HOLIDAY)
         addRange(2027, 10, 1, 7, DayType.HOLIDAY)
     }
 
@@ -114,7 +114,8 @@ object HolidayCalendar {
                 when {
                     isHoliday == 1 && holidayType == 1 -> DayType.HOLIDAY
                     isHoliday == 1 && holidayType == 2 -> DayType.MAKEUP_WORKDAY
-                    else -> DayType.NORMAL
+                    isHoliday == 0 && holidayType == 0 -> DayType.NORMAL
+                    else -> null
                 }
             }
         } catch (_: Exception) {
