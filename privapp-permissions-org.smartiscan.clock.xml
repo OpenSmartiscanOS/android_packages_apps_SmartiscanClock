@@ -3,5 +3,6 @@
     <privapp-permissions package="org.smartiscan.clock">
         <permission name="android.permission.SCHEDULE_EXACT_ALARM" />
         <permission name="android.permission.START_ACTIVITIES_FROM_BACKGROUND" />
+        <permission name="org.smartiscan.permission.BACKUP_RESTORE" />
     </privapp-permissions>
 </permissions>
